@@ -1,6 +1,6 @@
 {
     "name": "wasm-latex-tools",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "description": "Run LaTeX tools (texcount, latexdiff, latexpand, tex-fmt) in the browser using WebAssembly",
     "author": "Fares Abawi <fares@abawi.me> (https://abawi.me)",
     "license": "AGPL-3.0",
@@ -44,10 +44,11 @@
         "LICENSE"
     ],
     "devDependencies": {
-        "@types/node": "^20.0.0",
-        "rollup": "^3.29.0",
-        "rollup-plugin-dts": "^6.0.0",
-        "rollup-plugin-typescript2": "^0.36.0",
-        "typescript": "^5.2.0"
+        "@types/node": "^26.4.1",
+        "@typescript/native": "npm:typescript@^7.0.2",
+        "rollup": "^4.63.1",
+        "rollup-plugin-dts": "^6.5.1",
+        "rollup-plugin-typescript2": "^0.37.0",
+        "typescript": "npm:@typescript/typescript6@^6.0.2"
     }
 }
